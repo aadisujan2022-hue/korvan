@@ -45,3 +45,5 @@ footer p{max-width:52ch;color:var(--two)}
 }
 @media(max-width:420px){header{padding:0 10px}.bar{padding:6px;gap:2px}.logo{font-size:19px;gap:8px}.logo img{width:32px;height:32px}select{padding:10px 6px;max-width:34vw;font-size:14px}.btn.small{padding:10px 13px;font-size:14px}}
 .nogl #hero .top{background:url(s/home-en.jpg) center 60svh/min(60vw,320px) no-repeat}
+
+#rights small a{color:inherit;text-underline-offset:4px;pointer-events:auto}
