@@ -47,3 +47,5 @@ footer p{max-width:52ch;color:var(--two)}
 .nogl #hero .top{background:url(s/home-en.jpg) center 60svh/min(60vw,320px) no-repeat}
 
 #rights small a{color:inherit;text-underline-offset:4px;pointer-events:auto}
+
+a.btn:not([href]){cursor:default;transform:none}
