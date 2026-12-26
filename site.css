@@ -7,13 +7,11 @@ html{background:#FF6B5B;-webkit-text-size-adjust:100%;-webkit-font-smoothing:ant
 body{margin:0;color:var(--ink);font:500 19px/1.45 B,system-ui,"Noto Sans Tamil","Noto Sans Bengali","Noto Sans Myanmar",sans-serif;overflow-x:clip}
 h1,h2,p{margin:0}
 #stage{position:fixed;inset:0;width:100vw;height:100lvh;z-index:0;pointer-events:none}
-header{position:fixed;z-index:5;inset:14px 0 auto;display:grid;justify-items:center;pointer-events:none;padding:0 14px}
-.bar{pointer-events:auto;display:flex;align-items:center;gap:6px;width:min(100%,720px);padding:7px 7px 7px 9px;border-radius:99px;background:rgba(255,255,255,.72);backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);color:#14213D}
-.logo{display:flex;gap:10px;align-items:center;margin-right:auto;font:21px/1 H,sans-serif;letter-spacing:-.02em;color:inherit;text-decoration:none}.logo img{display:block}
-select{appearance:none;border:0;background:none;color:inherit;font:700 15px/1.4 B,system-ui,sans-serif;padding:10px 12px;border-radius:99px;cursor:pointer;text-align:right}
+header{position:fixed;z-index:5;inset:0 0 auto;padding:clamp(18px,3svh,30px) var(--pad);pointer-events:none}
+.logo{display:inline-flex;gap:11px;align-items:center;pointer-events:auto;font:600 25px/1 H,sans-serif;letter-spacing:-.03em;color:var(--ink);text-decoration:none}.logo img{display:block}
+select{appearance:none;-webkit-appearance:none;border:0;border-radius:0;margin:0;color:var(--ink);font:700 17px/1.5 B,system-ui,sans-serif;padding:9px 20px 9px 0;cursor:pointer;pointer-events:auto;background:linear-gradient(45deg,transparent 50%,currentColor 50%) calc(100% - 6px) 55%/6px 6px no-repeat,linear-gradient(-45deg,transparent 50%,currentColor 50%) 100% 55%/6px 6px no-repeat}option{color:#14213D;background:#fff}
 .btn{display:inline-block;background:var(--btn);color:var(--btnt);font-weight:700;font-size:18px;line-height:1.35;text-decoration:none;padding:15px 28px;border-radius:99px;transition:transform .2s;pointer-events:auto}
 .btn:hover{transform:scale(1.04)}.btn:active{transform:scale(.97)}
-.btn.small{white-space:nowrap;font-size:15px;padding:10px 18px;background:#14213D;color:#fff}
 :focus-visible{outline:3px solid #1B66FF;outline-offset:3px}
 main{position:relative;z-index:1;pointer-events:none}
 section{height:calc(var(--h)*1svh)}
@@ -24,8 +22,8 @@ section{height:calc(var(--h)*1svh)}
 :lang(ta) .split h2,:lang(bn) .split h2,:lang(my) .split h2{font-size:clamp(27px,3vw,52px)}
 h1,h2{font-family:H,system-ui,sans-serif;font-weight:600;letter-spacing:-.045em;line-height:1;text-wrap:balance}
 h1{font-size:clamp(50px,min(8vw,13.4svh),138px);max-width:12em}h2{font-size:clamp(44px,min(6.1vw,11svh),100px)}
-h2 span{display:block}.two{color:var(--two)}
-.sub{font-size:clamp(19px,1.75vw,27px);line-height:1.35;color:var(--ink);opacity:.8;margin-bottom:20px;text-wrap:balance}
+h2 span{display:block}
+.sub{font-size:clamp(19px,1.75vw,27px);line-height:1.35;color:var(--ink);margin-bottom:20px;text-wrap:balance}
 :lang(ta) h1,:lang(ta) h2,:lang(bn) h1,:lang(bn) h2,:lang(my) h1,:lang(my) h2{letter-spacing:0;line-height:1.3;font-size:clamp(31px,4.1vw,66px)}
 :lang(zh) h1,:lang(zh) h2{letter-spacing:0;line-height:1.15;font-size:clamp(40px,5.6vw,92px)}
 [data-w]{will-change:opacity,transform}
@@ -43,10 +41,10 @@ footer p{max-width:52ch;color:var(--two)}
   #by .pin{padding-bottom:30px}footer{margin-top:auto;font-size:14px;line-height:1.4}footer nav{justify-content:center;gap:0 22px;margin-bottom:8px}footer a{font-size:16px}
   .nums{width:100%;height:150px}.nums b{font-size:104px}.nums span{margin-top:6px}
 }
-@media(max-width:420px){header{padding:0 10px}.bar{padding:6px;gap:2px}.logo{font-size:19px;gap:8px}.logo img{width:32px;height:32px}select{padding:10px 6px;max-width:34vw;font-size:14px}.btn.small{padding:10px 13px;font-size:14px}}
+@media(max-width:420px){.logo{font-size:22px;gap:9px}.logo img{width:34px;height:34px}select{font-size:16px}}
 .nogl #hero .top{background:url(s/home-en.jpg) center 60svh/min(60vw,320px) no-repeat}
 
 #rights small a{color:inherit;text-underline-offset:4px;pointer-events:auto}
 
 a.btn:not([href]){cursor:default;transform:none}
-@media(max-width:350px){.logo{font-size:17px;gap:6px}.logo img{width:28px;height:28px}select{font-size:13px;padding:9px 4px}.btn.small{padding:9px 10px;font-size:13px}}
+
