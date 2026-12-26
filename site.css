@@ -49,3 +49,4 @@ footer p{max-width:52ch;color:var(--two)}
 #rights small a{color:inherit;text-underline-offset:4px;pointer-events:auto}
 
 a.btn:not([href]){cursor:default;transform:none}
+@media(max-width:350px){.logo{font-size:17px;gap:6px}.logo img{width:28px;height:28px}select{font-size:13px;padding:9px 4px}.btn.small{padding:9px 10px;font-size:13px}}
