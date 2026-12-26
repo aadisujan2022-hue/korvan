@@ -7,7 +7,7 @@ html{background:#FF6B5B;-webkit-text-size-adjust:100%;-webkit-font-smoothing:ant
 body{margin:0;color:var(--ink);font:500 19px/1.45 B,system-ui,"Noto Sans Tamil","Noto Sans Bengali","Noto Sans Myanmar",sans-serif;overflow-x:clip}
 h1,h2,p{margin:0}
 #stage{position:fixed;inset:0;width:100vw;height:100lvh;z-index:0;pointer-events:none}
-header{position:fixed;z-index:5;inset:0 0 auto;padding:clamp(18px,3svh,30px) var(--pad);pointer-events:none}
+header{display:flex;align-items:center;justify-content:space-between;position:fixed;z-index:5;inset:0 0 auto;padding:clamp(18px,3svh,30px) var(--pad);pointer-events:none}
 .logo{display:inline-flex;gap:11px;align-items:center;pointer-events:auto;font:600 25px/1 H,sans-serif;letter-spacing:-.03em;color:var(--ink);text-decoration:none}.logo img{display:block}
 select{appearance:none;-webkit-appearance:none;border:0;border-radius:0;margin:0;color:var(--ink);font:700 17px/1.5 B,system-ui,sans-serif;padding:9px 20px 9px 0;cursor:pointer;pointer-events:auto;background:linear-gradient(45deg,transparent 50%,currentColor 50%) calc(100% - 6px) 55%/6px 6px no-repeat,linear-gradient(-45deg,transparent 50%,currentColor 50%) 100% 55%/6px 6px no-repeat}option{color:#14213D;background:#fff}
 .btn{display:inline-block;background:var(--btn);color:var(--btnt);font-weight:700;font-size:18px;line-height:1.35;text-decoration:none;padding:15px 28px;border-radius:99px;transition:transform .2s;pointer-events:auto}
@@ -47,4 +47,5 @@ footer p{max-width:52ch;color:var(--two)}
 #rights small a{color:inherit;text-underline-offset:4px;pointer-events:auto}
 
 a.btn:not([href]){cursor:default;transform:none}
-
+.go{display:flex;align-items:center;gap:4px;margin-right:-10px}.go a{display:grid;place-items:center;min-width:44px;height:44px;margin:-4px 0;color:var(--ink);text-decoration:none;pointer-events:auto;transition:transform .2s}.go a:not(.word):hover{transform:translateY(-2px)}.go .word{font-weight:700;font-size:17px;padding:0 14px}.go .word:hover{text-decoration:underline;text-underline-offset:6px}
+@media(max-width:700px){.go .word{display:none}}
